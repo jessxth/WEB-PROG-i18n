@@ -72,6 +72,7 @@ function updateContent() {
   document.getElementById("Q5.A").textContent = i18next.t("Q5.A");
   document.getElementById("Q5.B").textContent = i18next.t("Q5.B");
   document.getElementById("Q5.C").textContent = i18next.t("Q5.C");
+  
 
   document.getElementById("btn-submit").textContent = i18next.t("submit");
 
